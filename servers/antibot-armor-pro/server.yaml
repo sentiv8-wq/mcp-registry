@@ -1,0 +1,18 @@
+name: antibot-armor-pro
+type: remote
+meta:
+  category: security
+  tags:
+    - security
+    - ad-fraud
+    - compliance
+    - privacy
+    - google-ads
+    - remote
+about:
+  title: Antibot Armor Pro
+  description: Read-only pre-pixel ad fraud X-Ray, Google Ads PMax traffic audit, CIPA/TCPA/GDPR compliance readiness, and self-hosted ROI diagnostics.
+  icon: https://antibotarmor.com/assets/img/logo-400.png
+remote:
+  transport_type: streamable-http
+  url: https://antibotarmor.com/mcp
